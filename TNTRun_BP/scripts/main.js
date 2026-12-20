@@ -26,7 +26,7 @@ function build(){
   cmd(`fill ${MIN-2} 78 ${MIN-2} ${MIN-2} 104 ${MAX+2} obsidian`);
   cmd(`fill ${MAX+2} 78 ${MIN-2} ${MAX+2} 104 ${MAX+2} obsidian`);
   cmd(`setworldspawn 0 101 0`);
-  say("Arena built at coordinates 0,0. Use §e/scriptevent tntrun:start§r to begin.");
+  say("Arena built at coordinates 0,0. Created by Felipe Rosales Espinoza. Use §e/scriptevent tntrun:start§r to begin.");
 }
 function reset(){
   state.running=false; state.countdown=0; state.tick=0; state.alive.clear(); state.winner=null;
