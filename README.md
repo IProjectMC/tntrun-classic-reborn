@@ -1,6 +1,6 @@
 # TNTRun: Classic Reborn
 
-**Created by Felipe Rosales Espinoza.**
+**Created by IProjectMC.**
 
 
 A modern Bedrock remake inspired by JellyBrick/TNTRUN (2016). The original archive contained an old PocketMine/MCPE arena in an obsolete world format, so this project recreates its multi-floor arena and core gameplay for current Bedrock.
