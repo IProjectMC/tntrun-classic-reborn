@@ -1,0 +1,54 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "TNTRun: Classic Reborn BP",
+    "description": "Modern Bedrock recreation inspired by JellyBrick's 2016 TNTRUN map.",
+    "uuid": "19804b74-77f8-4856-8fe5-8526ceecbf09",
+    "version": [
+      1,
+      0,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      21,
+      0
+    ]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "324db783-8bf8-4110-b073-9a6a285984b9",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "type": "script",
+      "language": "javascript",
+      "entry": "scripts/main.js",
+      "uuid": "56a207e3-dc53-4b4d-9b99-189e447044f3",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "uuid": "9a6f4851-5b55-4ed4-820e-7bbb7821a205",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "module_name": "@minecraft/server",
+      "version": "1.17.0"
+    }
+  ]
+}

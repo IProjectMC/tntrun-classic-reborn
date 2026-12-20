@@ -1,0 +1,29 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "TNTRun: Classic Reborn RP",
+    "description": "Minimal resources for TNTRun: Classic Reborn.",
+    "uuid": "9a6f4851-5b55-4ed4-820e-7bbb7821a205",
+    "version": [
+      1,
+      0,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      21,
+      0
+    ]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "b23586c2-967b-4328-8df6-c285b0358175",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ]
+}
